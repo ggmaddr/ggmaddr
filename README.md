@@ -41,6 +41,24 @@ grady@github:~$ cat about.txt
 
 ## `> ls ./projects --featured`
 
+### ▸ [AdLoop — AI Video Ads Optimizer](https://github.com/ggmaddr/AI-Video-Ads-Optimizer) &nbsp;`Dec 2026` &nbsp;[`Demo Page`](https://adloop-grady.pages.dev/) · [`Demo Video`](https://www.linkedin.com/feed/update/urn:li:activity:7536994296470847488/)
+
+<img src="./assset/adloop-node-graph.png" alt="AdLoop node graph — live view of every step in an ad job" width="560" />
+
+![Python](https://img.shields.io/badge/Python-0F1226?style=flat-square&logo=python&logoColor=2DE2E6)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F1226?style=flat-square&logo=fastapi&logoColor=2DE2E6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F1226?style=flat-square&logo=postgresql&logoColor=2DE2E6)
+![MCP](https://img.shields.io/badge/MCP-0F1226?style=flat-square&logo=anthropic&logoColor=2DE2E6)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-0F1226?style=flat-square&logo=opentelemetry&logoColor=2DE2E6)
+![LTX-Video](https://img.shields.io/badge/LTX--Video-0F1226?style=flat-square)
+
+**Generative AI video-ad system** with a multi-agent pipeline (LLM planner, variant writer, vision reviewer)
+- **Self-improving ad optimizer** (Thompson sampling): tests several versions of an ad, moves budget to the winner, and an LLM writes new versions from what worked — `-33% cost per customer` · `+40% customers` vs an even split across 30 simulated markets
+- **Crash-proof** fault-tolerant job queue on **PostgreSQL**: workers killed mid-render, `10/10 jobs finished` · `0 duplicate charges`
+- **Live node-graph view** of every step in a job: preview re-run steps, a crash, and the reviewer's verdict on each scene
+- **Price-guaranteed generation**: quote locked before rendering, cloud and local models side by side, DB-enforced cap, idempotent content-addressed caching
+- **MCP server (10 tools)** for other AI agents, with **OpenTelemetry** tracing and signed webhooks
+
 ### ▸ [AI Auto Trader → Robinhood](https://github.com/ggmaddr/automate-ml-trading-hidden-markov) &nbsp;`Jul 2026 — Present`
 
 <img src="./assset/robinhood-auto-trader-demo.png" alt="AI Auto Trader demo" width="560" />
